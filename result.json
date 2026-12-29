@@ -1,14 +1,10 @@
 {
-  "updated": "2026-12-28 18:05:40",
+  "updated": "2026-12-29 16:00:08",
   "market": {
-    "state": "bear",
-    "px": 6.355,
-    "ma20": 6.521,
-    "ma60": 6.602,
-    "vol_q": 17.0,
-    "dd60": -15.0,
-    "adj": 0.7,
-    "date": "2026-12-28"
+    "state": "range",
+    "px": 0,
+    "adj": 0.5,
+    "error": "HTTPSConnectionPool(host='push2his.eastmoney.com', port=443): Read timed out. (read timeout=10)"
   },
   "positions": [],
   "candidates": [],
